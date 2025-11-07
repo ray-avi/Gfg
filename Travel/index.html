@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+       
+        header{
+            display:flex;
+            justify-content: space-between;
+            background-color: aqua;
+            color: white;
+            align-items: center;
+            padding: 0rem 1rem ;
+        }
+        .header{
+            
+            position: sticky;
+            top: 0;
+        }
+
+        .left{
+            display: flex;
+            align-items: center;
+            color: red;
+            
+        }
+
+         .card{
+                width: 100%;
+                height: 50vh;
+            }
+
+        .img1{
+            border-radius: 100%;
+        }
+
+        .right a{
+            color: black;
+        }
+
+        .right{
+            display: flex;
+        }
+
+        .Home{
+            height: 100vh;
+            background-image: url("https://images.travelandleisureasia.com/wp-content/uploads/sites/3/2024/01/15134114/kashmir-deepanshu-nayak-1600x900.jpeg");
+            background-size: cover;
+            /* background-repeat: no-repeat; */
+            text-align: center;
+            
+            }
+
+        .grid{
+            display: grid;
+            /* grid-template-rows: 1fr 1fr; */
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 1rem;
+        }
+
+        footer{
+            display: flex;
+            justify-content: space-between;
+            background-color: greenyellow;
+            height: 3rem;
+            align-items: center;
+            padding: 0 1rem;
+            font-weight: bolder;
+        }
+
+        .heading{
+            text-align: center;
+        }
+
+        /* .Aboutus p{
+            width: 50vw;
+            text-align: center;
+        } */
+
+           
+
+
+        
+    </style>
+</head>
+<body>
+   <div class="container">
+
+    <div class="header">
+        <header>
+        <div class="left">
+            <img class="img1" src="https://images.pexels.com/photos/3278215/pexels-photo-3278215.jpeg?cs=srgb&dl=pexels-freestockpro-3278215.jpg&fm=jpg" alt="image" width="100">
+            <h1>Safari</h1>
+        </div>
+
+        <div class="right">
+            <nav>
+                <a href="#Home">Home</a>
+                <a href="#Details">Details</a>
+                <a href="#About us">About Us</a>
+                <a href="#Contact us">Contact Us</a>
+            </nav>
+        </div>
+        </header>
+    </div>
+
+    <div class="Home" id="Home">
+        <h1>Travel Agency</h1>
+        <h1>Welcome to Safari</h1>
+
+    </div>
+
+    <div class="Details" id="Details">
+        <h1 class="heading">Destinations</h1>
+
+        <div class="grid">
+
+            <div>
+                <img class="card" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQALTTn9gymAuwc1PYRW9QCLQ2_xqSeREwVrA&s" alt="image">
+            </div>
+            <div>
+                <img class="card" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQALTTn9gymAuwc1PYRW9QCLQ2_xqSeREwVrA&s" alt="image">
+
+            </div>
+            <div>
+                <img class="card" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQALTTn9gymAuwc1PYRW9QCLQ2_xqSeREwVrA&s" alt="image">
+
+            </div>
+            <div>
+                <img class="card" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQALTTn9gymAuwc1PYRW9QCLQ2_xqSeREwVrA&s" alt="image">
+
+            </div>
+            <div>
+                <img class="card" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQALTTn9gymAuwc1PYRW9QCLQ2_xqSeREwVrA&s" alt="image">
+
+            </div>
+            <div>
+                <img class="card" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQALTTn9gymAuwc1PYRW9QCLQ2_xqSeREwVrA&s" alt="image">
+
+            </div>
+        </div>
+
+    </div>
+
+
+    <div class="Aboutus" id="About us">
+        <h1 class="heading">About Us</h1>
+        <p>
+            Travel is more than just reaching a destination—it’s about the moments you collect along the way. 
+            Our platform is designed to help you explore the world with confidence and curiosity. Whether you're a solo traveler 
+            seeking adventure, a couple planning a romantic escape, or a family looking for a perfect holiday, we bring you personalized 
+            recommendations tailored to your travel style. Discover hidden gems, read honest traveler reviews, and access insider guides 
+            that go beyond tourist spots. From booking flights and hotels to suggesting authentic local experiences and dining options, 
+            we make your travel planning effortless and enjoyable. With us, your journey begins long before you pack your bags—because 
+            great travel starts with great planning.
+        </p>
+    </div>
+
+
+    <div class="Contactus" id="Contact us">
+
+        <h1 class="heading">Contact Us</h1>
+        <footer>
+            <div>Contact us: 91xxxxxxxx</div>
+            <div>xyz@gmail.com</div>
+        </footer>
+
+
+
+    </div>
+
+
+   </div>
+</body>
+</html>
